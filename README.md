@@ -54,10 +54,9 @@ Welcome to my GitHub profile! I'm a Computer Science student passionate about so
 
 ## 🌟 Featured Projects
 
-### 🚨 Fraud Detection System
+### 🚨 [Fraud Detection & Audit System](https://github.com/Krishnalund/Fraud_Detection_System)
 A project focused on analyzing data metrics and identifying potential fraudulent activities. Built to showcase clean user interface design paired with core logical problem-solving.
 * **Tech Stack:** HTML, CSS, JavaScript
-* ### 🚨 [Fraud Detection & Audit System](https://github.com/Krishnalund/Fraud_Detection_System)
 
 ### 💻 Java DSA & LeetCode Solutions
 A dedicated repository containing structured solutions to Data Structures & Algorithms problems. Updated regularly to strengthen programmatic problem-solving and optimization skills.
